@@ -4,7 +4,7 @@ Desenvolvo para a web desde 2009, com JavaScript e TypeScript no front-end e no 
 
 - Fui **tech lead e squad leader na Gupy** e **gerente de desenvolvimento de 4 times na Aarin**, uma fintech de pagamentos
 - Também trabalhei na **TecnoSpeed** (2015–2019)
-- Hoje desenvolvo o **Prestadores do Condomínio**, um sistema web que organiza com IA as indicações de prestadores feitas nos grupos de WhatsApp dos condomínios
+- Hoje desenvolvo **O Vizinho Indica**, um site de prestadores de serviço de Maringá e região, com avaliações de quem já contratou e indicações dos grupos de WhatsApp dos condomínios organizadas com IA
 
 ### O que eu faço
 
