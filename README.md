@@ -26,8 +26,8 @@ As três foram feitas com o Claude Code (IA) sob minha direção: defini o escop
 
 ### Outros projetos abertos
 
-- [clipboard-manager-electron](https://github.com/dotenorio/clipboard-manager-electron): gerenciador de área de transferência feito com Electron
-- [cmpr](https://github.com/dotenorio/cmpr): calcula o custo médio de uma reunião
+- [clipboard-manager-electron](https://github.com/dotenorio/clipboard-manager-electron): gerenciador de área de transferência para Windows, macOS e Linux, com busca no histórico e colar direto no cursor
+- [cmpr](https://github.com/dotenorio/cmpr): calcula em tempo real quanto custa uma reunião, com link para a agenda. [Usar](https://dotenorio.github.io/cmpr/)
 - [palestras](https://github.com/dotenorio/palestras): palestras que já apresentei
 
 ### Contato
